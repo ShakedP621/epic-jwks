@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "pilot-2-key",
+      "n": "vx6gO9g3rimsCVFKml8ix9Ftd8uS3hKfAZKVKkxGwP2shyzvlfpfMgEGLnCATLBgCmxJY0AazA-LvDNCWTL5UzCLjFtVsbUJknJF7mrcczrhVDM3AVAGTpkeuKaHTcovCr-TwGbLXUAwKfoLFqpnWyo2mAJ_mXQdBemsQPqKPS1z_a3zdRCTNSlMWaNYdXfZijfNd5yIY7TlzFrptB9_Ww93G-RXWtV8RZ8vdqidnmyk8_WZe4KrzXLfGMRIrUjx6TCuY3RqdEqggSa70eoeJN0kGRSsKTKtX8y_DbITCyEf8k5t6xOWWKG9EOBJBXy2dd6el4PIFXCz1NOz9IDbqQ",
+      "e": "AQAB"
+    }
+  ]
+}
